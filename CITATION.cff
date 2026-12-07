@@ -1,0 +1,33 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it as follows."
+
+title: "hicbench — benchmarking deep-learning Hi-C contact-map prediction"
+
+abstract: >
+  A benchmarking framework for evaluating computational
+  methods for 3D chromatin contact prediction. The framework
+  compares predicted Hi-C contact maps using quantitative
+  metrics, chromatin loop detection, and biological evidence
+  from regulatory interactions.
+
+authors:
+  - family-names: "Thu"
+    given-names: "Nguyen"
+    orcid: "https://orcid.org/0009-0003-9446-5051"
+
+version: 1.0.0
+
+date-released: "2026-12-07"
+
+url: "https://github.com/CBIGR/bulk_hic_prediction_benchmark"
+
+license: MIT
+
+keywords:
+  - Hi-C
+  - 3D chromatin architecture
+  - chromatin contact prediction
+  - benchmarking
+  - enhancer-gene interactions
+  - bioinformatics
