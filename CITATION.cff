@@ -12,9 +12,12 @@ abstract: >
   from regulatory interactions.
 
 authors:
-  - family-names: "Thu"
-    given-names: "Nguyen"
+  - family-names: "NGUYEN"
+    given-names: "Thu"
     orcid: "https://orcid.org/0009-0003-9446-5051"
+  - family-names: "VERMEIRSSEN"
+    given-names: "Vanessa"
+    orcid: "https://orcid.org/0000-0002-1975-0712"
 
 version: 1.0.0
 
